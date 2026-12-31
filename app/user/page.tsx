@@ -51,7 +51,7 @@ export default function page() {
               className="text-[20px] font-bold  w-max px-4 py-1"
               style={{ color: color }}
             >
-              Hello {userText}
+              {userText}
             </h1>
           ))}
         </div>
